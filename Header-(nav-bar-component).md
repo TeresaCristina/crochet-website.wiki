@@ -30,4 +30,19 @@ Add to index.htm:
 </head>
 ```
 
+### Using [Popper](https://popper.js.org/):
+
+```
+npm install popper.js --save
+```
+
+Add to angular.json:
+
+```
+"scripts": [
+            (...)
+           "./node_modules/jquery/dist/jquery.min.js"
+           ]
+```
+
 ### [Bootstrap Template](https://getbootstrap.com/docs/4.0/components/navbar/#how-it-works)
