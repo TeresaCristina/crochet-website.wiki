@@ -76,5 +76,6 @@ heroku logs --tail --app itch-for-stitch //this is your app`s name
 ```
 
 6. Possible issues for errors:
-*the /dist name is wrong
-*the budget for components needs to be bigger
+
+* the /dist name is wrong
+* the budget for components needs to be bigger
